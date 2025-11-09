@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Purchase Order Details - AlustarsCRM</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-10 w-full border-b border-slate-200 dark:border-slate-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="container mx-auto flex items-center justify-between whitespace-nowrap px-4 py-3">
+<div class="flex items-center gap-4 text-slate-900 dark:text-slate-50">
+<div class="h-6 w-6">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z" fill-rule="evenodd"></path>
+<path clip-rule="evenodd" d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">AlustarsCRM</h2>
+</div>
+<nav class="hidden items-center gap-6 md:flex">
+<a class="text-slate-600 dark:text-slate-400 text-sm font-medium hover:text-primary dark:hover:text-primary" href="#">Dashboard</a>
+<a class="text-slate-600 dark:text-slate-400 text-sm font-medium hover:text-primary dark:hover:text-primary" href="#">Sales</a>
+<a class="text-primary dark:text-primary text-sm font-bold" href="#">Purchases</a>
+<a class="text-slate-600 dark:text-slate-400 text-sm font-medium hover:text-primary dark:hover:text-primary" href="#">Contacts</a>
+<a class="text-slate-600 dark:text-slate-400 text-sm font-medium hover:text-primary dark:hover:text-primary" href="#">Reports</a>
+</nav>
+<div class="flex items-center gap-2">
+<button class="flex h-9 w-9 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined text-xl">settings</span>
+</button>
+<button class="flex h-9 w-9 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined text-xl">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-9" data-alt="User avatar image" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCyArg86EvGbyJ_EV3J-qbY7-ceO3ViJ5F1FuSv9AMFMxn2ycmKeKqJkKMpesAoLXLgwkpZOqucTmFLrUQREbHT0ij9CYbrdiT4_9GQC5AlUbTcYAIa8ZyHC4qjEHKPz6yS2v3X4BgDUt1wRQgl5r6h_apCvGfY87YQMRSM23ePvgHuKSbo_LyBb95OmqXD6UrRNUKaTFtQ8FVExZ3neVcRGSlwwzvjlTAdTwdI_cAAGzcHGv1J8v6-TSlUsnPhd7MNd1PMYrU5Gl0");'></div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1">
+<div class="container mx-auto max-w-5xl px-4 py-8">
+<!-- Page Header -->
+<div class="mb-6 flex flex-wrap items-center justify-between gap-4">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-3">
+<h1 class="text-slate-900 dark:text-slate-50 text-3xl font-bold tracking-tight">Purchase Order #PO-2024-105</h1>
+<span class="inline-flex items-center rounded-full bg-blue-100 dark:bg-blue-900/40 px-2.5 py-0.5 text-xs font-semibold text-blue-600 dark:text-blue-400">Sent</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Order Date: July 15, 2024</p>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="flex h-9 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-800 px-3 text-sm font-semibold text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined text-base">download</span>
+<span class="truncate">Download PDF</span>
+</button>
+<button class="flex h-9 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-800 px-3 text-sm font-semibold text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined text-base">print</span>
+<span class="truncate">Print</span>
+</button>
+<button class="flex h-9 min-w-[84px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg bg-primary px-3 text-sm font-semibold text-white hover:bg-primary/90">
+<span class="material-symbols-outlined text-base">check_circle</span>
+<span class="truncate">Mark as Fulfilled</span>
+</button>
+</div>
+</div>
+<!-- Document Container -->
+<div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
+<!-- Document Header -->
+<div class="grid grid-cols-1 gap-8 p-8 md:grid-cols-2">
+<div class="flex items-start gap-4">
+<div class="h-10 w-10 shrink-0 text-slate-800 dark:text-slate-200">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z" fill-rule="evenodd"></path>
+<path clip-rule="evenodd" d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z" fill-rule="evenodd"></path>
+</svg>
+</div>
+<div class="flex flex-col">
+<p class="font-bold text-slate-900 dark:text-slate-50">Alustars Inc.</p>
+<p class="text-sm text-slate-600 dark:text-slate-400">456 Commerce Blvd, Port City, PC 98765, USA</p>
+<p class="text-sm text-slate-600 dark:text-slate-400">contact@alustars.com | +1 (555) 123-4567</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-2xl font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400">Purchase Order</p>
+<p class="text-sm text-slate-600 dark:text-slate-400">#PO-2024-105</p>
+<p class="text-sm text-slate-600 dark:text-slate-400">July 15, 2024</p>
+</div>
+</div>
+<!-- Address Blocks -->
+<div class="grid grid-cols-1 gap-8 border-y border-slate-200 dark:border-slate-800 p-8 md:grid-cols-2">
+<div class="flex flex-col gap-1">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Supplier</p>
+<p class="text-slate-900 dark:text-slate-50 font-semibold">Global Trade Co.</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm">123 Industrial Ave, Suite 400</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Factory City, FC 54321, USA</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm">shipping@globaltrade.com</p>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Ship To</p>
+<p class="text-slate-900 dark:text-slate-50 font-semibold">Alustars Inc. Warehouse</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm">456 Commerce Blvd</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Port City, PC 98765, USA</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm">+1 (555) 987-6543</p>
+</div>
+</div>
+<!-- Line Items Table -->
+<div class="p-4">
+<div class="overflow-x-auto">
+<table class="w-full text-sm">
+<thead class="border-b border-slate-200 dark:border-slate-800">
+<tr class="text-slate-500 dark:text-slate-400">
+<th class="px-4 py-3 text-left font-medium">SKU</th>
+<th class="px-4 py-3 text-left font-medium">Product Name</th>
+<th class="px-4 py-3 text-right font-medium">Quantity</th>
+<th class="px-4 py-3 text-right font-medium">Unit Cost</th>
+<th class="px-4 py-3 text-right font-medium">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-slate-200 dark:border-slate-800">
+<td class="px-4 py-4 text-slate-600 dark:text-slate-400">SKU-001-A</td>
+<td class="px-4 py-4 font-semibold text-slate-800 dark:text-slate-200">High-Grade Aluminum Ingot</td>
+<td class="px-4 py-4 text-right text-slate-600 dark:text-slate-400">500</td>
+<td class="px-4 py-4 text-right text-slate-600 dark:text-slate-400">$2,500.00</td>
+<td class="px-4 py-4 text-right text-slate-600 dark:text-slate-400">$1,250,000.00</td>
+</tr>
+<tr class="border-b border-slate-200 dark:border-slate-800">
+<td class="px-4 py-4 text-slate-600 dark:text-slate-400">SKU-002-B</td>
+<td class="px-4 py-4 font-semibold text-slate-800 dark:text-slate-200">Copper Wiring Spool (100m)</td>
+<td class="px-4 py-4 text-right text-slate-600 dark:text-slate-400">200</td>
+<td class="px-4 py-4 text-right text-slate-600 dark:text-slate-400">$150.00</td>
+<td class="px-4 py-4 text-right text-slate-600 dark:text-slate-400">$30,000.00</td>
+</tr>
+<tr>
+<td class="px-4 py-4 text-slate-600 dark:text-slate-400">SKU-003-C</td>
+<td class="px-4 py-4 font-semibold text-slate-800 dark:text-slate-200">Titanium Fastener Kit</td>
+<td class="px-4 py-4 text-right text-slate-600 dark:text-slate-400">1000</td>
+<td class="px-4 py-4 text-right text-slate-600 dark:text-slate-400">$75.50</td>
+<td class="px-4 py-4 text-right text-slate-600 dark:text-slate-400">$75,500.00</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Totals Section -->
+<div class="flex justify-end p-8">
+<div class="grid w-full max-w-sm grid-cols-2 gap-y-2 text-sm">
+<span class="text-slate-500 dark:text-slate-400">Subtotal</span>
+<span class="text-right text-slate-700 dark:text-slate-300">$1,355,500.00</span>
+<span class="text-slate-500 dark:text-slate-400">Tax (8%)</span>
+<span class="text-right text-slate-700 dark:text-slate-300">$108,440.00</span>
+<span class="col-span-2 my-2 border-t border-slate-200 dark:border-slate-800"></span>
+<span class="text-base font-bold text-slate-900 dark:text-slate-50">Grand Total</span>
+<span class="text-right text-base font-bold text-slate-900 dark:text-slate-50">$1,463,940.00</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
